@@ -1,0 +1,15 @@
+# Originals and research: never leave this machine
+assets/raw/
+research/
+# Plate check images (local verification only)
+_check/
+# Local tooling output
+node_modules/
+screenshots/
+.playwright-mcp/
+.vercel/
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/
